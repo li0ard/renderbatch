@@ -7,12 +7,12 @@
   "author": "li0ard",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/li0ard/bash.git"
+    "url": "git+https://github.com/li0ard/renderbatch.git"
   },
   "bugs": {
-    "url": "https://github.com/li0ard/bash/issues"
+    "url": "https://github.com/li0ard/renderbatch/issues"
   },
-  "homepage": "https://github.com/li0ard/bash#readme",
+  "homepage": "https://github.com/li0ard/renderbatch#readme",
   "description": "Decoder and HTML builder for Blazor RenderBatch frames",
   "license": "MIT",
   "scripts": {
